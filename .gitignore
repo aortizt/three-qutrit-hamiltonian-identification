@@ -1,1 +1,13 @@
-
+/runs/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.olean
+*.ilean
+*.aux
+*.swp
+*.bak
+/.spyproject/
+.idea/
+.vscode/
