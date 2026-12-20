@@ -1,0 +1,3 @@
+# Preserve the recovered input bytes across platforms, including all text files.
+* -text
+*.npz binary
