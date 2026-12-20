@@ -1,0 +1,92 @@
+[
+  {
+    "p": 1009,
+    "i": 469,
+    "omega": 374,
+    "sha256_stacked_pi_mean_grouped": "8101d53e9ece93151fc0874e7dc8e7496b62085f1dcf0e8e69ee366a53b47bbf",
+    "sha256_stacked_pi_mean_interleaved": "e27b547ed4fecc1fa4a829431e77ec0d0cfb6cc4fbfa7880e7045d9903c20808",
+    "sha_matches_cert": true,
+    "rank_mean_h": 432,
+    "rank_mean_2h": 432,
+    "rank_mean_stack": 441,
+    "rank_odd_h": 423,
+    "rank_odd_2h": 423,
+    "rank_odd_stack": 432,
+    "det_two_time_minor": 340,
+    "n_rows_first": 432,
+    "n_rows_second": 9,
+    "n_rows_total": 441,
+    "cols_increasing": true,
+    "rank_zero_completion_mean_stack": 432,
+    "zero_anchor_ranks": [
+      315,
+      403,
+      432
+    ],
+    "rank_N_h": 3,
+    "rank_N_2h": 3,
+    "triangular": {
+      "1": {
+        "rank_O": 648,
+        "rank_C": 108,
+        "det_O": 365,
+        "det_C": 90,
+        "cert_O": 365,
+        "cert_C": 90
+      },
+      "2": {
+        "rank_O": 648,
+        "rank_C": 108,
+        "det_O": 940,
+        "det_C": 347,
+        "cert_O": 940,
+        "cert_C": 347
+      }
+    }
+  },
+  {
+    "p": 1093,
+    "i": 530,
+    "omega": 151,
+    "sha256_stacked_pi_mean_grouped": "809b0f244762b3fd5088f0928b53dcf04767c0f1cb29f469f634001b2e7be9d9",
+    "sha256_stacked_pi_mean_interleaved": "b471b87fdcaf27ec2aea8bfbd2f039e743ce2683b4344fe1f101a17442e482ec",
+    "sha_matches_cert": true,
+    "rank_mean_h": 432,
+    "rank_mean_2h": 432,
+    "rank_mean_stack": 441,
+    "rank_odd_h": 423,
+    "rank_odd_2h": 423,
+    "rank_odd_stack": 432,
+    "det_two_time_minor": 524,
+    "n_rows_first": 432,
+    "n_rows_second": 9,
+    "n_rows_total": 441,
+    "cols_increasing": true,
+    "rank_zero_completion_mean_stack": 432,
+    "zero_anchor_ranks": [
+      315,
+      403,
+      432
+    ],
+    "rank_N_h": 3,
+    "rank_N_2h": 3,
+    "triangular": {
+      "1": {
+        "rank_O": 648,
+        "rank_C": 108,
+        "det_O": 581,
+        "det_C": 815,
+        "cert_O": 581,
+        "cert_C": 815
+      },
+      "2": {
+        "rank_O": 648,
+        "rank_C": 108,
+        "det_O": 374,
+        "det_C": 869,
+        "cert_O": 374,
+        "cert_C": 869
+      }
+    }
+  }
+]

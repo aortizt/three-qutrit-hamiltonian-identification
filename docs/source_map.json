@@ -1,0 +1,377 @@
+{
+  "source_archive": "PRA_r05_Research_Code_Deposit_Candidate_2026-12-17.zip",
+  "source_archive_sha256": "6399fb6da3f9097855acb2a0888dbb72dfa8a16752142f08f8bb418d5fb5219f",
+  "source_prefix": "PRA_r05_research_code_candidate",
+  "manuscript_snapshot": {
+    "PRA_r06_Supplement.tex": "270b340816c8e1948b54b5ddb5b661eeb485978ceb3efb26466c6a3a707417a7",
+    "QEG_PRA_manuscript_r06_author_review.tex": "5591030fd86d19e003ecce35ff6922ca7da5ddbc6aa76c8ffa10112507a0bc3b"
+  },
+  "files": {
+    "returned_frozen_r03/RUN_ALL_Spyder_r03.py": {
+      "source": "returned_frozen_r03/RUN_ALL_Spyder_r03.py",
+      "sha256": "3cd24fb48cab053b2da28139dce8f05349f64f7b5fa4fa568d6c2c389c7141d8",
+      "role": "Historical r03 launcher. Use the root launcher for isolated writes.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/verify_witness.py": {
+      "source": "returned_frozen_r03/verify_witness.py",
+      "sha256": "e4ca5dee9c7e8c94a1355246a03517a1e1bf898a34824d920062d7c8447d67c5",
+      "role": "Table I and the finite-angle witness at the numerical anchor.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/verification.json": {
+      "source": "returned_frozen_r03/verification.json",
+      "sha256": "843185922d4b4bfb9c3f0c35f31d5358106bf8b84f75f8b238eddecb8f30d246",
+      "role": "Numerical baseline for Table I and single-setting probabilities.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/jacobian_r03.npz": {
+      "source": "returned_frozen_r03/jacobian_r03.npz",
+      "sha256": "6b8968dbceec653e62efd9aa8d09cc184a45290461e688df04cf35063f888f43",
+      "role": "Frozen numerical odd and mean Jacobians and the retained anchor.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/exact_rank_certificate.py": {
+      "source": "returned_frozen_r03/exact_rank_certificate.py",
+      "sha256": "b1720118d480a0661f6422de1472ce78c0c490b650b57a76e63a87b840c3c28f",
+      "role": "Table II generator and verification of each selected minor.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/exact_rank_certificate_1009.json": {
+      "source": "returned_frozen_r03/exact_rank_certificate_1009.json",
+      "sha256": "347a3dff04d2d8a3959d578aa7a18da4f5deca6bcd51dfb00baa2b059b01dd4e",
+      "role": "Table II selected rows, columns and determinants modulo 1009.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/exact_rank_certificate_1093.json": {
+      "source": "returned_frozen_r03/exact_rank_certificate_1093.json",
+      "sha256": "6952f8cc0875df06e70ec90fc250eb397afb9f8c5da3bf4165d8decd5f2db193",
+      "role": "Table II selected rows, columns and determinants modulo 1093.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "returned_frozen_r03/SHA256SUMS.original.txt": {
+      "source": "returned_frozen_r03/SHA256SUMS.txt",
+      "sha256": "6d7b0bff897b11ea1267f49248efb446f4e3e89cea7848994444baa0a27db201",
+      "role": "Whole historical manifest. Seven computational entries are distributed.",
+      "provenance": "PRA r03, recovered by OpenMath OS"
+    },
+    "src/ent441/RUN_ENT441_Spyder.py": {
+      "source": "r04_replay/ENT441_r01/RUN_ENT441_Spyder.py",
+      "sha256": "74743c4d5483b6ef008dff77aa6dda4989b561137eb063cbc034a2c5831e3ea0",
+      "role": "Coupled two-time rank, modular Jacobians and the zero-completion control.",
+      "provenance": "ENT441 paper branch using Claude model and field code"
+    },
+    "src/ent441/RUN_ENT441_Numerical_Spyder.py": {
+      "source": "r04_replay/ENT441_r01/RUN_ENT441_Numerical_Spyder.py",
+      "sha256": "201f7ff32e4d56a836100c74307319bf72ba873150e5877fc48b8de402a632da",
+      "role": "Fréchet Jacobians, inverse, seeded trials and decoupled rejection.",
+      "provenance": "ENT441 paper branch using Claude model and field code"
+    },
+    "src/ent441/RUN_ENT441_Triangular_Spyder.py": {
+      "source": "r04_replay/ENT441_r01/RUN_ENT441_Triangular_Spyder.py",
+      "sha256": "fe7f47976bdb0c4ad975b8f688b065e1ebb894f269b72a4d04fc32e9eec93948",
+      "role": "Two-time odd and conditional mean maps at the coupled witness.",
+      "provenance": "ENT441 paper branch using Claude model and field code"
+    },
+    "src/ent441/claude_qutrit_model.py": {
+      "source": "r04_replay/ENT441_r01/claude_qutrit_model.py",
+      "sha256": "01176cc37e36631170d07e4b179e39ca0f228ed7884280b066dbd63aed1ade42",
+      "role": "Shared model code. Identical to the earlier Claude qutrit_model.py.",
+      "provenance": "ENT441 paper branch using Claude model and field code"
+    },
+    "reference/ent441/exact_certificate.json": {
+      "source": "r04_replay/ENT441_r01/results/exact_certificate.json",
+      "sha256": "b270b012c67b25e4589a2527084ca84277a7d566f78fd9f14f1897c0933812e9",
+      "role": "Coupled 441-row minors and SHA-256 values of the two stacked matrices.",
+      "provenance": "ENT441 paper branch"
+    },
+    "reference/ent441/triangular_certificate.json": {
+      "source": "r04_replay/ENT441_r01/results/triangular_certificate.json",
+      "sha256": "03354b6c81c755949660ff56e713727d751d3732a15e17bf58e2cde92df7ad51",
+      "role": "Rows and columns for the eight coupled triangular determinants.",
+      "provenance": "ENT441 paper branch"
+    },
+    "reference/ent441/numerical_results.json": {
+      "source": "r04_replay/ENT441_r01/results/numerical_results.json",
+      "sha256": "f1e6e050e6528354d0fed91abbc1588959fc928aca19746c51e3a6c9ae8a62d8",
+      "role": "Fréchet spectra, noiseless and noisy recovery, held-out errors and rejection.",
+      "provenance": "ENT441 paper branch"
+    },
+    "reference/ent441/jacobian_hamiltonian_frechet.npz": {
+      "source": "r04_replay/ENT441_r01/results/jacobian_hamiltonian_frechet.npz",
+      "sha256": "66999f1010a39016d33fa3f83add738aedaf6abe4fcb83c952c8f614fe921473",
+      "role": "The two normalized Hamiltonian derivatives used for the Fisher comparison.",
+      "provenance": "ENT441 paper branch"
+    },
+    "reference/ent441/jacobian_mod_1009.npz": {
+      "source": "r04_replay/ENT441_r01/results/jacobian_mod_1009.npz",
+      "sha256": "4eff9b68c4b503a128c8eaf6fb17156f3226c973bffffd3241d217cb57f2508b",
+      "role": "Exact single-time mean matrices at h and 2h modulo 1009.",
+      "provenance": "ENT441 paper branch"
+    },
+    "reference/ent441/jacobian_mod_1093.npz": {
+      "source": "r04_replay/ENT441_r01/results/jacobian_mod_1093.npz",
+      "sha256": "739878af6639ec827493a09e4b4ef95bc167f509ad40df523c054401b03d7f71",
+      "role": "Exact single-time mean matrices at h and 2h modulo 1093.",
+      "provenance": "ENT441 paper branch"
+    },
+    "history/initial_unguarded_negative_control.json": {
+      "source": "r04_replay/ENT441_r01/results/initial_unguarded_negative_control.json",
+      "sha256": "ad3932779d9ce651f2004e98bb80946c07f803d0beb621593b060dfa906ff07b",
+      "role": "Historical failure of the unguarded inverse. Never used as an accepted target.",
+      "provenance": "ENT441, superseded control"
+    },
+    "src/audit/VERIFY_INDEPENDENT_Spyder.py": {
+      "source": "r04_replay/VERIFY_INDEPENDENT_Spyder.py",
+      "sha256": "c940b6ee66203e53ca453aabf04143e63087e849067cf1421e8ce38c6e6f987b",
+      "role": "Independent operator-level Jacobians and replay of the selected minors.",
+      "provenance": "PRA r04 integration, using ENT441 and OpenMath OS helpers"
+    },
+    "src/audit/VERIFY_ZERO_KERNELS_Spyder.py": {
+      "source": "r04_replay/VERIFY_ZERO_KERNELS_Spyder.py",
+      "sha256": "438ef6791b9864f599679536af8c49315ce258cd56b0a500091f3f8a51b0e550",
+      "role": "Exact kernel identities using full sector operators and both kick signs.",
+      "provenance": "PRA r04 integration, using ENT441 and OpenMath OS helpers"
+    },
+    "src/audit/RUN_DESIGN_AUDIT_Spyder.py": {
+      "source": "r04_replay/RUN_DESIGN_AUDIT_Spyder.py",
+      "sha256": "0b3d27ea899a78f67730a3592e0029b4b02d3ab3965cab293a0eb84b65c923dd",
+      "role": "Fisher selection and exact binomial threshold tests.",
+      "provenance": "PRA r04 integration, using ENT441 and OpenMath OS helpers"
+    },
+    "reference/audit/independent_ENT441.json": {
+      "source": "r04_replay/results/independent_ENT441.json",
+      "sha256": "9195d6a4e4947a4f236690000bb09127ad9bd01c12e3dffa985b93f8f0012ef4",
+      "role": "Reference ranks, independent determinants and matrix comparisons.",
+      "provenance": "PRA r04 integration"
+    },
+    "reference/audit/design_and_binomial.json": {
+      "source": "r04_replay/results/design_and_binomial.json",
+      "sha256": "7397c932d66a255bd1498e9a08e9f612491953ed1a0acc455d0347968f633000",
+      "role": "All five selected row sets, Fisher criteria and Table III.",
+      "provenance": "PRA r04 integration"
+    },
+    "reference/audit/zero_kernel_check.json": {
+      "source": "r04_replay/results/zero_kernel_check.json",
+      "sha256": "f26de0260cb3c141d56ce872489a557ecda4ebe5e0e3ebae5e8558ea1d130034",
+      "role": "Exact checks of the 38 supplied kernel vectors.",
+      "provenance": "PRA r04 integration"
+    },
+    "src/omos_r03/independent_modular_certificate_2026-12-16.py": {
+      "source": "r04_replay/omos_replay/independent_modular_certificate_2026-12-16.py",
+      "sha256": "cb1f0156e23d3682ab9d6bfef5079faeac156613e1527e5000819a3af50f4923",
+      "role": "Alternate explicit-basis generator for all six Table II minors.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "src/omos_r03/numeric_replay_2026-12-16.py": {
+      "source": "r04_replay/omos_replay/numeric_replay_2026-12-16.py",
+      "sha256": "c1a7bc33ffdebc09d394b49c1bf10c5dad23b211e43fe98271fe7ee8baf1f2c6",
+      "role": "Independent numerical comparison with the original r03 NPZ.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "src/omos_r03/p0_exact_checks_2026-12-16.py": {
+      "source": "r04_replay/omos_replay/p0_exact_checks_2026-12-16.py",
+      "sha256": "66d9de30075dc15e468f3c630d46d913d36db2995bd8f82a9e65f5543262af2a",
+      "role": "Symbolic slope, probability gap, equal marginals and projector identities.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "src/omos_r03/p2_exact_recovery_certificate_2026-12-16.py": {
+      "source": "r04_replay/omos_replay/p2_exact_recovery_certificate_2026-12-16.py",
+      "sha256": "38eba886e76d0f1c1c47adb56c1e119ff48f31b354d6360d4b04b3a8b9dccdc8",
+      "role": "Earlier M = I triangular control, distinct from the coupled design.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "src/omos_r03/zero_anchor_exact_kernel_2026-12-16.py": {
+      "source": "r04_replay/omos_replay/zero_anchor_exact_kernel_2026-12-16.py",
+      "sha256": "99c8160d1da3b29c499a6a5e7752d70ef8c7923c2f1f61eb45f582e0abd0a4b2",
+      "role": "Single diagonal odd-kernel control over all settings.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/kernels/zero_anchor_exact_ranks_2026-12-16.json": {
+      "source": "r04_replay/omos_replay/zero_anchor_exact_ranks_2026-12-16.json",
+      "sha256": "e784b57098a467eb9cc76f5fc2a377440254b5d2a148bb5852a898e4863ff9e9",
+      "role": "Ranks, dimensions and digests of the two exceptional-anchor kernel files.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/kernels/zero_anchor_mean_exact_kernels_2026-12-16.json": {
+      "source": "r04_replay/omos_replay/zero_anchor_mean_exact_kernels_2026-12-16.json",
+      "sha256": "b880eab64352326e1239fab9804e658b295146fb6b3426b74552e92827f4bef1",
+      "role": "The 29 mean kernel lifts on X and Z.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/kernels/zero_anchor_odd_exact_kernels_2026-12-16.json": {
+      "source": "r04_replay/omos_replay/zero_anchor_odd_exact_kernels_2026-12-16.json",
+      "sha256": "654fb3021051617550128f9b9a42722795b75a00e70c8217087be3217b5e881f",
+      "role": "The nine odd kernel lifts on X.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/omos_r03/independent_certificate_results_2026-12-16.json": {
+      "source": "r04_replay/omos_replay/independent_certificate_results_2026-12-16.json",
+      "sha256": "c53991a7317c1aec0275769008def3585dcda8c59c0a7732aef2fb899a482df4",
+      "role": "Explicit-basis ranks and six independently evaluated determinant witnesses.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/omos_r03/p0_exact_checks_2026-12-16.out": {
+      "source": "r04_replay/omos_replay/p0_exact_checks_2026-12-16.out",
+      "sha256": "9e68c63a2f07e6c605cf3ef84cb3c10054d6f4cb30b0dab0d90b0add8b21027e",
+      "role": "Recorded symbolic checks, captured as JSON.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/omos_r03/numeric_replay_2026-12-16.out": {
+      "source": "r04_replay/omos_replay/numeric_replay_2026-12-16.out",
+      "sha256": "f946140afcb8cfab6262bc0aa71d8287074f013ce195be05d3b67c25745eaebc",
+      "role": "Independent numerical comparison with r03, captured as JSON.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/omos_r03/p2_exact_recovery_certificate_1009_2026-12-16.json": {
+      "source": "r04_replay/omos_replay/p2_exact_recovery_certificate_1009_2026-12-16.json",
+      "sha256": "b2fd314807c2079f285b86778f2547ce872662bc6908a82d0d09c701626b7671",
+      "role": "Historical M = I positive control modulo 1009.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "reference/omos_r03/p2_exact_recovery_certificate_1093_2026-12-16.json": {
+      "source": "r04_replay/omos_replay/p2_exact_recovery_certificate_1093_2026-12-16.json",
+      "sha256": "f7e4f031a00ba9cd9ff2a21c08ab59713c3a8a9cc6f3a403fad10fe48124138a",
+      "role": "Historical M = I positive control modulo 1093.",
+      "provenance": "OpenMath OS r03 audit"
+    },
+    "history/reconstructed_1009.json": {
+      "source": "r04_replay/audit_input_2026-12-16/QEG_PRA_r03/exact_rank_certificate_1009.json",
+      "sha256": "11ce7def2f56a0acd2aaa6a14ad43b5b95614f2007d6c3b448aabc58492b2661",
+      "role": "Earlier reconstruction of index lists, compared with the recovered source.",
+      "provenance": "PRA r04 historical reconstruction"
+    },
+    "history/reconstructed_1093.json": {
+      "source": "r04_replay/audit_input_2026-12-16/QEG_PRA_r03/exact_rank_certificate_1093.json",
+      "sha256": "82e31b8ce9e3d3ab7641056f6d89bd090c63a5e5fcc9c31571b437f094a33e0a",
+      "role": "Earlier reconstruction of index lists, compared with the recovered source.",
+      "provenance": "PRA r04 historical reconstruction"
+    },
+    "src/omos_r04/independent_full_replay.py": {
+      "source": "omos_r04_gate/independent_full_replay.py",
+      "sha256": "ad174aaf84a7de454b1323904d6f6bcb948d0ac861d03f6f91405ec39509f2cb",
+      "role": "Independent state-level modular matrices, hashes, ranks and determinants.",
+      "provenance": "OpenMath OS r04, path adaptation from r05"
+    },
+    "reference/omos_r04/independent_full_replay.json": {
+      "source": "omos_r04_gate/originals/independent_full_replay.json",
+      "sha256": "c63db89996f5d9e974f17d9938e01f05615ea905b116f26a6fb2a625ac8bbcdf",
+      "role": "Independent state-level modular matrices, hashes, ranks and determinants.",
+      "provenance": "OpenMath OS r04, original reference"
+    },
+    "src/omos_r04/analytic_checks.py": {
+      "source": "omos_r04_gate/analytic_checks.py",
+      "sha256": "c478a087fab1eac98c72e4c436b56d24e46f160f8fba34321dd08fd5ee24ed00",
+      "role": "Symbolic and numerical checks including binomial minima and visibility scenarios.",
+      "provenance": "OpenMath OS r04, path adaptation from r05"
+    },
+    "reference/omos_r04/analytic_checks.json": {
+      "source": "omos_r04_gate/originals/analytic_checks.json",
+      "sha256": "4677d106ae42e34edca09127b559987bbb7ef6b45bb6fafa643ac24b577111e4",
+      "role": "Symbolic and numerical checks including binomial minima and visibility scenarios.",
+      "provenance": "OpenMath OS r04, original reference"
+    },
+    "src/omos_r04/verify_kernels_independent.py": {
+      "source": "omos_r04_gate/verify_kernels_independent.py",
+      "sha256": "058ae825188ab3bd2e1e83aecf1ac7502cc8d8af165c5b775dbd5981948b727f",
+      "role": "Second exact check of the 38 supplied kernel vectors.",
+      "provenance": "OpenMath OS r04, path adaptation from r05"
+    },
+    "reference/omos_r04/verify_kernels_independent.json": {
+      "source": "omos_r04_gate/originals/verify_kernels_independent.json",
+      "sha256": "c7b4c014770d6265228015210da9be00aed30fa5fb143a8140a77e4c5577c497",
+      "role": "Second exact check of the 38 supplied kernel vectors.",
+      "provenance": "OpenMath OS r04, original reference"
+    },
+    "formal/OMOS_PRA_Algebra_2026-12-16.lean": {
+      "source": "omos_r04_gate/lean_replay/OMOS_PRA_Algebra_2026-12-16.lean",
+      "sha256": "65c0e5245591993d38da5ebb2509e3f750a69bd083e930c44aa8a76bf31b6020",
+      "role": "Algebraic lemmas only.",
+      "provenance": "OpenMath OS r04 Lean replay"
+    },
+    "formal/OMOS_PRA_Algebra_fresh.log": {
+      "source": "omos_r04_gate/lean_replay/OMOS_PRA_Algebra_fresh.log",
+      "sha256": "357fbd4dbc7a1e4eee153c93ab04af2314eb054d456f5f88c97074a639f52e90",
+      "role": "Historical build or axiom report.",
+      "provenance": "OpenMath OS r04 Lean replay"
+    },
+    "formal/QEGKickAuditAxioms_2026_12_16.lean": {
+      "source": "omos_r04_gate/lean_replay/QEGKickAuditAxioms_2026_12_16.lean",
+      "sha256": "b0a4fbbcdcc8f07aab3dfc6d9934ebcc461e2179a04aa2a8f159ffbeb4d2607b",
+      "role": "Algebraic lemmas only.",
+      "provenance": "OpenMath OS r04 Lean replay"
+    },
+    "formal/QEGKickAuditAxioms_fresh.log": {
+      "source": "omos_r04_gate/lean_replay/QEGKickAuditAxioms_fresh.log",
+      "sha256": "042cba0958d51c4b7d577c4675e0e1b2b2d894baf26ef180542584abd574a5a8",
+      "role": "Historical build or axiom report.",
+      "provenance": "OpenMath OS r04 Lean replay"
+    },
+    "formal/QEGKickAudit_2026_12_16.lean": {
+      "source": "omos_r04_gate/lean_replay/QEGKickAudit_2026_12_16.lean",
+      "sha256": "f24616a99ad3dad369e52726148261a8be6cda057f13e8f6e1c5e2ad30de5bb5",
+      "role": "Algebraic lemmas only.",
+      "provenance": "OpenMath OS r04 Lean replay"
+    },
+    "formal/QEGKickAudit_fresh.log": {
+      "source": "omos_r04_gate/lean_replay/QEGKickAudit_fresh.log",
+      "sha256": "1d1c249835dbd65ec634c13ec7ccf5c7a3195077a5b0d35af35ed088bb548662",
+      "role": "Historical build or axiom report.",
+      "provenance": "OpenMath OS r04 Lean replay"
+    },
+    "src/claude/qutrit_core.py": {
+      "source": "claude_r04_gate/code/qutrit_core.py",
+      "sha256": "44ff49c7957b84d59ad68da4d66259e1fa3100fbc1f041276e83198d870c26f5",
+      "role": "Independently implemented sector, projectors and derivatives.",
+      "provenance": "Claude r04 audit"
+    },
+    "src/claude/check_algebra.py": {
+      "source": "claude_r04_gate/code/check_algebra.py",
+      "sha256": "c4928e972bfc5d4a2aa20120bf32ebcfb10cff8a7cd3ab1a55d4197ae3dab5a2",
+      "role": "Angle and gap checks, seven-gate circuit and additional algebra controls.",
+      "provenance": "Claude r04 audit"
+    },
+    "reference/claude/check_algebra.json": {
+      "source": "claude_r04_gate/results/check_algebra.json",
+      "sha256": "b6c0d61f3108caccabc15386379e63a53196cb0dc2b7bed3f97c55ad536950e9",
+      "role": "Angle and gap checks, seven-gate circuit and additional algebra controls.",
+      "provenance": "Claude r04 audit"
+    },
+    "src/claude/check_binomial_noise.py": {
+      "source": "claude_r04_gate/code/check_binomial_noise.py",
+      "sha256": "ca0840ac0a3bd6b1e5548affaada3e4bce1f159fcaa6fb9992060ef991e53574",
+      "role": "Tables III and IV and the non-depolarizing channel simulation.",
+      "provenance": "Claude r04 audit"
+    },
+    "reference/claude/check_binomial_noise.json": {
+      "source": "claude_r04_gate/results/check_binomial_noise.json",
+      "sha256": "4154195531abe085e1eed1ad70b0f8ff5121ecc4492800ab8e95aaf02c011c7d",
+      "role": "Tables III and IV and the non-depolarizing channel simulation.",
+      "provenance": "Claude r04 audit"
+    },
+    "src/claude/check_loewner.py": {
+      "source": "claude_r04_gate/code/check_loewner.py",
+      "sha256": "9759feb5ccf7a476ece48dc6c62d5e3eb4fe50428931a562dc84756e67dee09a",
+      "role": "Ordering of the Fisher matrices and comparison of pivot row sets.",
+      "provenance": "Claude r04 audit"
+    },
+    "reference/claude/check_loewner.json": {
+      "source": "claude_r04_gate/results/check_loewner.json",
+      "sha256": "bb6d43940e35358a0c5209085a736063cfe475a4a8878551a3722381aad31892",
+      "role": "Ordering of the Fisher matrices and comparison of pivot row sets.",
+      "provenance": "Claude r04 audit"
+    },
+    "src/claude/check_ranks_fisher.py": {
+      "source": "claude_r04_gate/code/check_ranks_fisher.py",
+      "sha256": "4a11daa1b27dec9d4ba9e6b0338a0b4cb29a40dfbc0eaeab788de23868a3859a",
+      "role": "Independent numerical spectra, Fisher ratios and five designs.",
+      "provenance": "Claude r04 audit"
+    },
+    "reference/claude/check_ranks_fisher.json": {
+      "source": "claude_r04_gate/results/check_ranks_fisher.json",
+      "sha256": "4a796bf67d48ccf43a003ebb5e41d7c7ee01a97361fd56833def813b32a74b85",
+      "role": "Independent numerical spectra, Fisher ratios and five designs.",
+      "provenance": "Claude r04 audit"
+    }
+  }
+}

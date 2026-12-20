@@ -1,0 +1,9 @@
+{
+ "min_eig(F_labeled - F_pooled)": 2.578309944501119e-09,
+ "max_eig(F_labeled - F_pooled)": 0.0003209252029138604,
+ "min_eig(F_pi - F_pooled)": 7.094368089542935e-08,
+ "min_eig(F_labeled - F_pi)": -0.00040166846476067297,
+ "max_eig(F_labeled - F_pi)": 0.0003069333689241554,
+ "modular_pivot_rows_identical_1009_1093": false,
+ "modular_pivot_rows_same_set": true
+}

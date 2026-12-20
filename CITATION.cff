@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the archived software version used for your calculation and the associated paper separately."
+title: "Three-qutrit Hamiltonian identification: reproducibility software"
+type: software
+authors:
+  - family-names: "Ortiz-Tapia"
+    given-names: "Arturo"
+    orcid: "https://orcid.org/0000-0001-5199-7670"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/aortizt/three-qutrit-hamiltonian-identification"
+abstract: "Python generators and independent checks for sign-resolved and mean-probability measurements on three qutrits. Includes selected algebraic lemmas and reproducible synthetic benchmarks."
+keywords:
+  - qutrits
+  - Hamiltonian identification
+  - quantum measurements
+  - reproducibility

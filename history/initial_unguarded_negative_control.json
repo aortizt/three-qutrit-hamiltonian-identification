@@ -1,0 +1,211 @@
+{
+  "frechet": [
+    {
+      "rank": [
+        432,
+        432,
+        432
+      ],
+      "smax": 2.1852359093361637,
+      "s432": 0.15707420978371733,
+      "s441": 1.9960963348455261e-16
+    },
+    {
+      "rank": [
+        432,
+        432,
+        432
+      ],
+      "smax": 3.773650948358582,
+      "s432": 0.009009678151385273,
+      "s441": 5.828310378129237e-16
+    },
+    {
+      "rank": [
+        441,
+        441,
+        441
+      ],
+      "smax": 3.93800691448812,
+      "s432": 0.30716569875458144,
+      "s441": 0.2515236449758768
+    }
+  ],
+  "runs": [
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13029657640124587
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.13318774026073785
+        }
+      ],
+      "sK": 0.5728941121867321,
+      "unitarity_defect": 1.5285577309948774e-14,
+      "residual": 1.3832007415111701e-14,
+      "branch_gap": 1.3168497654707279,
+      "coupling_scale": 1,
+      "shots_per_setting_per_sign": null,
+      "W_error_op": 1.5317908626763024e-14,
+      "heldout_t_1p5_RMSE": 6.37750921047042e-16,
+      "status": "synthetic_only"
+    },
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13021876454899273
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.1332447121985638
+        }
+      ],
+      "sK": 0.5735176267155772,
+      "unitarity_defect": 0.02630099227241229,
+      "residual": 0.019505594976659383,
+      "branch_gap": 1.317212088900647,
+      "coupling_scale": 1,
+      "shots_per_setting_per_sign": 1000000,
+      "W_error_op": 0.014914410432874392,
+      "heldout_t_1p5_RMSE": 0.0005679331771432057,
+      "status": "synthetic_only"
+    },
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13890999017219485
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.14037850042962027
+        }
+      ],
+      "sK": 0.05961182363442091,
+      "unitarity_defect": 1.39087246773369e-13,
+      "residual": 7.61425255796266e-14,
+      "branch_gap": 1.3479078392744788,
+      "coupling_scale": 0.1,
+      "shots_per_setting_per_sign": null,
+      "W_error_op": 8.477864683211918e-14,
+      "heldout_t_1p5_RMSE": 1.7475909833241783e-15,
+      "status": "synthetic_only"
+    },
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13890977182201816
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.1403472224546355
+        }
+      ],
+      "sK": 0.06124309165151909,
+      "unitarity_defect": 0.21092007579297378,
+      "residual": 0.11109360636002155,
+      "branch_gap": 1.347462760296954,
+      "coupling_scale": 0.1,
+      "shots_per_setting_per_sign": 1000000,
+      "W_error_op": 0.12770414818783676,
+      "heldout_t_1p5_RMSE": 0.002266595441397365,
+      "status": "synthetic_only"
+    },
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13903874700114618
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.14078224089857966
+        }
+      ],
+      "sK": 0.005963398082900618,
+      "unitarity_defect": 1.3851282848330338e-12,
+      "residual": 7.390755257625956e-13,
+      "branch_gap": 1.3480708804000132,
+      "coupling_scale": 0.01,
+      "shots_per_setting_per_sign": null,
+      "W_error_op": 8.121422632839087e-13,
+      "heldout_t_1p5_RMSE": 1.651154243528084e-14,
+      "status": "synthetic_only"
+    },
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13900250093047367
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.1407604023352415
+        }
+      ],
+      "sK": 0.007466695148979005,
+      "unitarity_defect": 1.3787423686466795,
+      "residual": 0.96097430351977,
+      "branch_gap": 1.3398079163505567,
+      "coupling_scale": 0.01,
+      "shots_per_setting_per_sign": 1000000,
+      "W_error_op": 1.1656010618568085,
+      "heldout_t_1p5_RMSE": 0.020631734528885663,
+      "status": "synthetic_only"
+    },
+    {
+      "readout": [
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.06677400822762672,
+          "sN": 0.13904005306705733
+        },
+        {
+          "rankO": 648,
+          "rankN": 108,
+          "sO": 0.08793498593304526,
+          "sN": 0.1407864108137747
+        }
+      ],
+      "sK": 2.5056711877445553e-15,
+      "unitarity_defect": 11.217129314760856,
+      "residual": 1.4682143585299865,
+      "branch_gap": 0.18373496014421065,
+      "coupling_scale": 0,
+      "shots_per_setting_per_sign": null,
+      "W_error_op": 3.2437781763751725,
+      "heldout_t_1p5_RMSE": 0.02989744200806242,
+      "status": "DECOUPLED_NONIDENTIFIABLE: numerical pseudoinverse/polar output not a valid reconstruction"
+    }
+  ]
+}

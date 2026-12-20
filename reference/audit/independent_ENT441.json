@@ -1,0 +1,68 @@
+[
+  {
+    "prime": 1009,
+    "ENT441_rank_sequence": [
+      423,
+      432,
+      423,
+      432,
+      432,
+      441
+    ],
+    "det": 340,
+    "matrix_sha256_matches": true,
+    "zero_anchor_ranks": [
+      315,
+      403,
+      432
+    ],
+    "zero_completion_two_time_mean": 432,
+    "triangular_dets_h_2h": [
+      [
+        365,
+        90
+      ],
+      [
+        940,
+        347
+      ]
+    ],
+    "N_ranks_h_2h": [
+      3,
+      3
+    ]
+  },
+  {
+    "prime": 1093,
+    "ENT441_rank_sequence": [
+      423,
+      432,
+      423,
+      432,
+      432,
+      441
+    ],
+    "det": 524,
+    "matrix_sha256_matches": true,
+    "zero_anchor_ranks": [
+      315,
+      403,
+      432
+    ],
+    "zero_completion_two_time_mean": 432,
+    "triangular_dets_h_2h": [
+      [
+        581,
+        815
+      ],
+      [
+        374,
+        869
+      ]
+    ],
+    "N_ranks_h_2h": [
+      3,
+      3
+    ]
+  }
+]

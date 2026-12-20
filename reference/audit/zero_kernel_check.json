@@ -1,0 +1,14 @@
+{
+  "odd": {
+    "independent_exact_kernel_vectors": 9,
+    "source_detector_operator_pairs_per_vector": 36,
+    "all_coefficients_zero": true,
+    "sha256_matches": true
+  },
+  "mean": {
+    "independent_exact_kernel_vectors": 29,
+    "source_detector_operator_pairs_per_vector": 36,
+    "all_coefficients_zero": true,
+    "sha256_matches": true
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "slope 2/3 entry",
+    "pass": true,
+    "detail": "diag=[2/3, -1/3, -1/3]"
+  },
+  {
+    "name": "slope diag (2/3,-1/3,-1/3)",
+    "pass": true,
+    "detail": "[2/3, -1/3, -1/3]"
+  },
+  {
+    "name": "gap at (pi/2,pi/4)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "gap at (pi,pi/4)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "gap alpha=0.04 approx 1.19e-4",
+    "pass": true,
+    "detail": "1.185027e-04"
+  },
+  {
+    "name": "5% overrotation pi -0.6%",
+    "pass": true,
+    "detail": "-0.6156%"
+  },
+  {
+    "name": "5% overrotation pi/2 +7.8%",
+    "pass": true,
+    "detail": "7.8459%"
+  },
+  {
+    "name": "equal-marginal squared gaps 2,149/50,49/50",
+    "pass": true,
+    "detail": "[np.float64(1.9999999999999991), np.float64(2.979999999999998), np.float64(0.9799999999999994)]"
+  },
+  {
+    "name": "pair norm sqrt(149)/5",
+    "pass": true,
+    "detail": "2.441311123147"
+  },
+  {
+    "name": "circuit Eq (27) exact all 27 words",
+    "pass": true,
+    "detail": "maxerr=2.220e-16"
+  },
+  {
+    "name": "binomial row 1 n=385,k=145,size=2.826191e-07,power=0.900333",
+    "pass": true,
+    "detail": "(2.826191182295885e-07, 0.9003333071204719)"
+  },
+  {
+    "name": "binomial row 2 n=91,k=38,size=2.475309e-07,power=0.907705",
+    "pass": true,
+    "detail": "(2.4753090072040023e-07, 0.9077051929305819)"
+  },
+  {
+    "name": "binomial row 3 n=523,k=194,size=2.440517e-07,power=0.900403",
+    "pass": true,
+    "detail": "(2.4405169976506577e-07, 0.9004030743001711)"
+  },
+  {
+    "name": "binomial row 4 n=104,k=43,size=2.734279e-07,power=0.900677",
+    "pass": true,
+    "detail": "(2.734278669089739e-07, 0.9006766018252162)"
+  },
+  {
+    "name": "noise scenario Ideal",
+    "pass": true,
+    "detail": "eta=1.000000,N=285,n=143"
+  },
+  {
+    "name": "noise scenario Optimistic",
+    "pass": true,
+    "detail": "eta=0.910149,N=344,n=172"
+  },
+  {
+    "name": "noise scenario Moderate",
+    "pass": true,
+    "detail": "eta=0.764689,N=487,n=244"
+  },
+  {
+    "name": "noise scenario Stress",
+    "pass": true,
+    "detail": "eta=0.513371,N=1081,n=541"
+  }
+]

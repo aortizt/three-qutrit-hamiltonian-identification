@@ -1,0 +1,14 @@
+{
+  "odd": {
+    "vectors": 9,
+    "all_kernel_identities_zero": true,
+    "rank_mod_1009": 9,
+    "sha256": "654fb3021051617550128f9b9a42722795b75a00e70c8217087be3217b5e881f"
+  },
+  "mean": {
+    "vectors": 29,
+    "all_kernel_identities_zero": true,
+    "rank_mod_1009": 29,
+    "sha256": "b880eab64352326e1239fab9804e658b295146fb6b3426b74552e92827f4bef1"
+  }
+}

@@ -2,7 +2,9 @@
 
 Reproducibility software for Arturo Ortiz-Tapia’s *Hidden Hamiltonian information in finite-angle three-qutrit measurements: odd-response blindness and mean-probability recovery*.
 
-**Release candidate 1.0.0-rc.1 · manuscript r06 · 19 December 2026.** This working snapshot awaits the author’s licensing and release decisions. The [claim map](docs/CLAIMS.md) connects the paper to the generators, certificates and tests. [Recomputed tables](docs/PAPER_VALUES.md) give the values from the curation run.
+**Software 1.0.0 · manuscript r06** · [MIT license](LICENSE) · [Attribution](NOTICE.md)
+
+The [claim map](docs/CLAIMS.md) connects the paper to the generators, certificates and tests. [Recomputed tables](docs/PAPER_VALUES.md) give the values from the curation run.
 
 The test case asks what information is lost when sign-resolved probabilities are reduced to their odd component. At the specified coupled witness the two-time mean Jacobian has rank 441. The rank result gives local recovery. The stronger uniqueness result uses joint sign-resolved data, full-rank conditions and the strict spectral band. The package uses exact algebra and synthetic calculations. No measurement data, private project directories, hardware account or external physics dataset are needed.
 
@@ -45,9 +47,9 @@ The last, roundoff-level singular values in Table I can change with the numerica
 ## Files and credit
 
 - [Source map](docs/source_map.json) records the original r05 ZIP, hashes of the r06 TeX sources, and the previous path, origin, role and SHA-256 of each retained file.
-- `returned_frozen_r03/` holds the seven unmodified scientific files and a renamed copy of the original 15-entry checksum list. Eight editorial and administrative files remain with the private archive. The root manifest covers the distributed tree.
+- `returned_frozen_r03/` holds the seven unmodified scientific files and a renamed copy of the original 15-entry checksum list. This distribution omits eight historical editorial and administrative files. The root manifest covers the distributed tree.
 - `src/` holds the paper-specific ENT441, OpenMath OS and Claude implementations, integration drivers and a new lift reconstruction. `reference/` contains frozen outputs and kernel inputs. `history/` isolates the older reconstructed minors and the failed unguarded inverse.
 - [Lean notes](formal/README.md) describe the algebraic lemmas and the original build logs. The Python command does not run Lean or prove the analytic parts of the paper.
 - [Provenance and rights](NOTICE.md) distinguishes the scientific contribution, prior methods and software assistance. [Maintenance](MAINTENANCE.md) explains how to test and archive future versions.
 
-Cite the exact archived software release and cite the paper separately. [CITATION.cff](CITATION.cff) describes this candidate. It carries no publication DOI.
+For a published release, cite the Zenodo DOI for the specific software version you used. For an untagged checkout, record the Git commit. [CITATION.cff](CITATION.cff) supplies the software metadata. Cite the paper separately.

@@ -1,0 +1,174 @@
+{
+  "Phi(-5)_50digits": "0.000000286651571879193911673752332875",
+  "bracket_contains_Phi(-5)": true,
+  "binomial_scans_all_n": {
+    "pi/2": {
+      "p0": "7/27",
+      "p1": "11/27",
+      "claimed_n_k": [
+        385,
+        145
+      ],
+      "found_n_k": [
+        385,
+        145
+      ],
+      "match": true,
+      "ambiguous_n_in_bracket": [],
+      "size": 2.826191182295885e-07,
+      "power": 0.9003333071204719,
+      "infeasible_n_above_minimum_within_+60": [
+        386,
+        387,
+        389,
+        390,
+        392,
+        395
+      ]
+    },
+    "pi": {
+      "p0": "5/27",
+      "p1": "13/27",
+      "claimed_n_k": [
+        91,
+        38
+      ],
+      "found_n_k": [
+        91,
+        38
+      ],
+      "match": true,
+      "ambiguous_n_in_bracket": [],
+      "size": 2.4753090072040023e-07,
+      "power": 0.9077051929305819,
+      "infeasible_n_above_minimum_within_+60": [
+        92
+      ]
+    },
+    "pi/2,bound": {
+      "p0": "727/2700",
+      "p1": "1073/2700",
+      "claimed_n_k": [
+        523,
+        194
+      ],
+      "found_n_k": [
+        523,
+        194
+      ],
+      "match": true,
+      "ambiguous_n_in_bracket": [],
+      "size": 2.4405169976506577e-07,
+      "power": 0.9004030743001711,
+      "infeasible_n_above_minimum_within_+60": [
+        525,
+        528
+      ]
+    },
+    "pi,bound": {
+      "p0": "527/2700",
+      "p1": "1273/2700",
+      "claimed_n_k": [
+        104,
+        43
+      ],
+      "found_n_k": [
+        104,
+        43
+      ],
+      "match": true,
+      "ambiguous_n_in_bracket": [],
+      "size": 2.734278669089739e-07,
+      "power": 0.9006766018252162,
+      "infeasible_n_above_minimum_within_+60": [
+        105,
+        106,
+        108
+      ]
+    }
+  },
+  "tableIV": {
+    "Ideal": {
+      "eta": 1.0,
+      "N_pi/2": 285,
+      "n_pi": 143,
+      "total_pi": 286,
+      "claimed": [
+        1,
+        285,
+        143,
+        286
+      ],
+      "match": true
+    },
+    "Optimistic": {
+      "eta": 0.910149,
+      "N_pi/2": 344,
+      "n_pi": 172,
+      "total_pi": 344,
+      "claimed": [
+        0.910149,
+        344,
+        172,
+        344
+      ],
+      "match": true
+    },
+    "Moderate": {
+      "eta": 0.764689,
+      "N_pi/2": 487,
+      "n_pi": 244,
+      "total_pi": 488,
+      "claimed": [
+        0.764689,
+        487,
+        244,
+        488
+      ],
+      "match": true
+    },
+    "Stress": {
+      "eta": 0.513371,
+      "N_pi/2": 1081,
+      "n_pi": 541,
+      "total_pi": 1082,
+      "claimed": [
+        0.513371,
+        1081,
+        541,
+        1082
+      ],
+      "match": true
+    }
+  },
+  "calibration_shots_0.01_halfwidth": {
+    "5sigma_worstcase_var": 62500,
+    "2sigma_p0.26": 7696
+  },
+  "nondepolarizing_sim": {
+    "g1=g2=phi=0.03": {
+      "gap_pi/2_rel": 1.0320843413974095,
+      "gap_pi_rel": 0.8778796225599359,
+      "p(W-)_pi_shift": 0.01809190776889874,
+      "p(W+)_pi_shift": -0.01809190776889802
+    },
+    "g1=0.03,g2=0.06,phi=0.03 (r03 model)": {
+      "gap_pi/2_rel": 1.0995808767283164,
+      "gap_pi_rel": 0.8650120234388184,
+      "p(W-)_pi_shift": 0.01999821874980473,
+      "p(W+)_pi_shift": -0.01999821874980462
+    },
+    "g1=0.03,g2=0.06,phi=0": {
+      "gap_pi/2_rel": 1.2845497574478146,
+      "gap_pi_rel": 0.9819164386366095,
+      "p(W-)_pi_shift": 0.0026790461279097844,
+      "p(W+)_pi_shift": -0.00267904612790959
+    },
+    "g=0,phi=0.03": {
+      "gap_pi/2_rel": 0.8228361280477868,
+      "gap_pi_rel": 0.8766005076956391,
+      "p(W-)_pi_shift": 0.018281406267312977,
+      "p(W+)_pi_shift": -0.01828140626731245
+    }
+  }
+}

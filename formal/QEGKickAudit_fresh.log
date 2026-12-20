@@ -1,0 +1,99 @@
+QEGKickAudit_2026_12_16.lean:81:6: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im, map_mul, map_neg,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:81:15: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im, map_sub, map_neg,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:81:24: warning: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im, map_sub, map_mul,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:84:6: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im, map_mul, map_neg,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:84:15: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im, map_sub, map_neg,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:84:24: warning: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im, map_sub, map_mul,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:87:0: warning: automatically included section variable(s) unused in theorem `QEG.kick_dag`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QEGKickAudit_2026_12_16.lean:99:19: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [kick, add_mul, mul_add, one_mul, mul_one, smul_mul_assoc, mul_smul_comm, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:99:36: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [kick, add_mul, mul_add, one_mul, mul_one, smul_mul_assoc, mul_smul_comm, Matrix.smul_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:112:40: warning: This simp argument is unused:
+  neg_one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, one_mul, neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:131:0: warning: automatically included section variable(s) unused in theorem `QEG.double_comm_of_projector`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QEGKickAudit_2026_12_16.lean:154:40: warning: This simp argument is unused:
+  neg_one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, one_mul, neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QEGKickAudit_2026_12_16.lean:233:38: warning: This simp argument is unused:
+  neg_one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, neg_mul, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+real	0m3.053s
+user	0m3.259s
+sys	0m0.660s

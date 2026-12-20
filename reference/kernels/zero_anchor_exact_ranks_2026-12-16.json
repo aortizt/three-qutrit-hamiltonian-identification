@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "anchor": "H_6=0, t=1, alpha=pi/2",
+  "exact_characteristic_zero_ranks": {
+    "odd": 315,
+    "mean": 403,
+    "joint": 432
+  },
+  "odd_exact_independent_kernel_vectors": 9,
+  "mean_exact_independent_XZ_kernel_vectors": 29,
+  "modular_lower_bounds_at_1009_and_1093": {
+    "odd": 315,
+    "mean": 403,
+    "joint": 432
+  },
+  "source": "Ultramath member m6 exact lift scripts; outputs re-verified by lead on 2026-12-16",
+  "sha256": {
+    "odd_kernels": "654fb3021051617550128f9b9a42722795b75a00e70c8217087be3217b5e881f",
+    "mean_kernels": "b880eab64352326e1239fab9804e658b295146fb6b3426b74552e92827f4bef1"
+  },
+  "p1009_selected_minor_determinants": {
+    "odd_315": 517,
+    "mean_403": 791,
+    "joint_432": 420
+  },
+  "independent_confirmation": "m7 pure-Python unbounded-integer replay also reproduced all six Cayley minors and the zero-anchor exact certificates"
+}
